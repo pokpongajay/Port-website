@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+ 
+.aj-navbar{
+    background: orange;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.aj-navbar a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section{
+    padding: 40px;
+    text-align: center;
+}
+
+#about{
+    background: white;
+}
+
+#skills{
+    background: #f2f2f2;
+}
+
+#projects{
+    background: white;
+}
+
+#contact{
+    background: #f2f2f2;
+}
+
+.project {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px auto;
+    width: 60%;
+    background: #fff;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #333;
+    font-size: 24px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+}
